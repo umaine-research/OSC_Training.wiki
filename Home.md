@@ -40,7 +40,7 @@ If you need to access support from OSC, you can do so through the following opti
 
 4. Creating a [consulting ticket](https://www.osc.edu/contact/client_support_request) by completing the form shown here.
 
-![Help Ticket](OSC_help_ticket.png)
+![Help Ticket](https://github.com/umaine-research/OSC_Training/blob/main/images/OSC_help_ticket.png)
 
 <br>
 
@@ -86,7 +86,7 @@ Directories
 
 There are currently four main directories that you will need to know: 
 
-![directories](OSC_directories)
+![directories](https://github.com/umaine-research/OSC_Training/blob/main/images/OSC_directories.png)
 
 
 1. **Home directory:** This directory has a quota of 500GB of storage. This directory is backed up regularly, and not purged. Additionally, home directories are shared across nodes and called by their environmental variable or username:
