@@ -16,11 +16,11 @@ If you are interested in obtaining more information about using the services at 
 
 4. Once you have done that, go back to the portal and login again to confirm account setup. (It might take 24 hours for our system to accept the new account. If it doesn’t work the first time, don’t panic!)
 
-5. Email Kevin Wentworth at [kevin.wentworth@umaine.edu](mailto:kevin.wentworth@umaine.edu) with your account information and he will attach your account to the UMaine allocation.
+5. Email Kevin Wentworth at [kevin.wentworth@umaine.edu](mailto:kevin.wentworth@umaine.edu) with your account information and he will attach your account to the project allocation.
 
 If you need assistance with HPC account setup, storage allocations, or login access please fill out the Advanced Research Computing [services request form](https://umaine.edu/arcsim/arc-services-request/).
 
-Once your user account is attached to UMaine, you should be able to follow the user guide (see below) for the system you are on. 
+Once your user account is attached to the correct project, you should be able to follow the user guide (see below) for the system you are on. 
 
 <br />
 
