@@ -18,7 +18,7 @@ Step 1. - Complete the Self-paced Onboarding Training
 <br>
 Step 2. - Complete the Quiz
 
-* [Onboarding Quiz Access](https://forms.gle/WDXLpZv3d922LZrWA) 
+* [Onboarding Quiz Access](https://forms.gle/RSiKCaQdZz9AS83HA) 
 
 <br>
 
