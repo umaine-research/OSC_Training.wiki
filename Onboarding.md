@@ -29,9 +29,13 @@ This documentation is to help new users get onboarded with compute clusters at O
 
 Step 2 - Onboarding Quiz
 ============
-Please complete the short quiz covering the introductory materials above.
+Please complete the short quiz covering the introductory materials above. The quiz should only take you about 10 minutes to complete, although there is no time limit and multiple attempts are allowed.
 
-* [Onboarding Quiz Access](https://forms.gle/RSiKCaQdZz9AS83HA) 
+* [Onboarding Quiz](https://forms.gle/bvKvYfsVeSure7w1A) 
+<br>
+<br>
+
+> If you have any questions about any of the material covered on the quiz, or would like further clarification on any of the content, please reach out to [Laura Jackson](laura.jackson@maine.edu).
 
 <br>
 
@@ -45,23 +49,46 @@ Get an account and request project access by going to https://my.osc.edu/ and cl
 
 - Once you have done that, go back to the portal and login again to confirm account setup. (It might take 24 hours for our system to accept the new account. If it doesn’t work the first time, don’t panic!)
 
-Once your user account is attached to the correct project, you should be able to follow the user guide (see below) for the system you are on.
+<br>
+
+Once your user account is attached to the correct project, you should be able to follow the login guides (see below) to get connected.
 
 <br>
 
 Step 4 - Login
 ============
-The following information explains how to connect to the HPC Open OnDemand portal. Additional documentation on how to get connected can be found [here](https://www.osc.edu/resources/getting_started/getting_connected)
+The following information explains how to connect to the Owens or Pitzer clusters at OSC. Additional information on how to get connected can be found in the [Getting Connected Documentation](https://www.osc.edu/resources/getting_started/getting_connected).
+
+<br>
+
+**OnDemand portal Access**
 
 * Click the following link → http://ondemand.osc.edu/
 
 * Enter your username/email
 
+<br>
+
+**SSH Access**
+
+The ‘ssh’ command is the standard way to connect to HPC remote clusters. SSH is available within Linux and from the terminal app in the MAC OS. If you are using Windows, you will need an SSH client, such as PuTTY, Bitvise, OpenSSH. Initiate a login session as follows to connect to any available node:
+
+<br>
+
+* Connect to Owens cluster: `ssh username@owens.osc.edu`
+
+* Connect to Pitzer cluster: `ssh username@pitzer.osc.edu`
+
+* Connect with X11 Windows support(usually required for applications with graphical user interfaces): `ssh -X username@pitzer.osc.edu`
+
+With an X Windows server you will be able to run graphical applications on our clusters that display on your workstation. To do this, you will need to launch your X Windows server before connecting to our systems. Then, when setting up your SSH connection, you will need to be sure to enable "X11 Forwarding". For users of the command-line ssh client, you can do this by adding the "-X" option.
+
+If you are connecting with PuTTY, the checkbox to enable X11 forwarding can be found in the connections pane under "Connections → SSH → X11".
+
+For other SSH clients, consult their documentation to determine how to enable X11 forwarding.
+
+<br>
 
 
 
 
-
-
-
-***
