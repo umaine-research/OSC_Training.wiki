@@ -10,6 +10,8 @@ Step 1. - Complete the Self-paced Onboarding Training
 
 * [Introduction to OSC Webinar Recording](https://vimeo.com/502772400)
 
+* ![Introduction Webinar Powerpoint](https://github.com/umaine-research/OSC_Training/blob/main/images/Intro_OSC_virtual_072021.pdf)
+
 * [Introduction to Linux](https://www.osc.edu/documentation/tutorials/unix_basics)
 
 * [Introduction to OnDemand](https://youtu.be/DfK7CppI-IU)
