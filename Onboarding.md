@@ -63,15 +63,20 @@ The following information explains how to connect to the Owens or Pitzer cluster
 
 **OnDemand portal Access**
 
+OnDemand is the "one stop shop" for access to OSC High Performance Computing resources. With OnDemand, you can upload and download files, create, edit, submit, and monitor jobs, run GUI applications, and connect via SSH, all via a web browser, with no client software to install and configure.
+
 * Click the following link → http://ondemand.osc.edu/
 
 * Enter your username/email
+
+> Currently, the site is confirmed to work with newer versions of Chrome (87+), Firefox (87+), and Internet Explorer (11+). OSC is still working to expand availability to additional clients and are planning on including compatibility for mobile devices (phones and tablets) in the future. 
+
 
 <br>
 
 **SSH Access**
 
-The ‘ssh’ command is the standard way to connect to HPC remote clusters. SSH is available within Linux and from the terminal app in the MAC OS. If you are using Windows, you will need an SSH client, such as PuTTY, Bitvise, OpenSSH. Initiate a login session as follows to connect to any available node:
+The ‘ssh’ command is the standard way to connect and interact with HPC clusters. Once you've established an SSH connection, you will be presented with some informational text about the cluster you've connected to followed by a UNIX command prompt. SSH is available within Linux and from the terminal app in the MAC OS. If you are using Windows, you will need an SSH client, such as PuTTY, Bitvise, OpenSSH. Initiate a login session as follows to connect to any available node:
 
 
 * Connect to Owens cluster: `ssh username@owens.osc.edu`
