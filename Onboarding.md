@@ -28,10 +28,17 @@ Please complete the short quiz covering the introductory materials above.
 
 Step 3 - Account and Project Access
 ============
-Get an account and request project access
+Get an account and request project access by going to https://my.osc.edu/ and click on the blue 'Sign Up' button to create a new account.
+
+- Complete the New User Registration form with your information, but DO NOT check the box for PI-eligible.
+
+- IF you have been invited to a current project by email, enter the project ID and access number in the box labeled 'Project Access' in the lower right of the registration screen to be added to the given project. Then watch for the account confirmation email and click on the link in that email to confirm your identity.
+
+- Once you have done that, go back to the portal and login again to confirm account setup. (It might take 24 hours for our system to accept the new account. If it doesn’t work the first time, don’t panic!)
+
+Once your user account is attached to the correct project, you should be able to follow the user guide (see below) for the system you are on.
 
 <br>
-
 
 Step 4 - Login
 ============
