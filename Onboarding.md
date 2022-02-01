@@ -73,7 +73,6 @@ The following information explains how to connect to the Owens or Pitzer cluster
 
 The ‘ssh’ command is the standard way to connect to HPC remote clusters. SSH is available within Linux and from the terminal app in the MAC OS. If you are using Windows, you will need an SSH client, such as PuTTY, Bitvise, OpenSSH. Initiate a login session as follows to connect to any available node:
 
-<br>
 
 * Connect to Owens cluster: `ssh username@owens.osc.edu`
 
