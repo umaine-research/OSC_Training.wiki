@@ -8,12 +8,19 @@ Step 1 - Self-Guided Training
 This documentation is to help new users get onboarded with compute clusters at Ohio Supercomputing Center.
 <br/>
 
-
+**OSC**
 * [Introduction to OSC Webinar Recording](https://vimeo.com/502772400) and [Powerpoint](https://github.com/umaine-research/OSC_Training/blob/main/images/Intro_OSC_virtual_072021.pdf)
-
-* [Introduction to Linux](https://www.osc.edu/documentation/tutorials/unix_basics)
-
 * [Introduction to OnDemand](https://youtu.be/DfK7CppI-IU)
+* [OSC Login Environment](https://www.osc.edu/supercomputing/login-environment-at-osc)
+
+
+**Linux**
+* [Introduction to Linux](https://www.osc.edu/content/batch-tutorial)
+* [Command Line Fundamentals](https://www.osc.edu/content/linux-command-line-fundamentals)
+* [Linux Shortcuts](https://www.osc.edu/documentation/tutorials/unix-basics/unix-shortcuts)
+
+**Supercomputing**
+* [Supercomputing FAQs](https://www.osc.edu/resources/getting_started/supercomputing_faq)
 
 
 <br>
