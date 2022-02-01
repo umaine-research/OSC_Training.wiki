@@ -12,7 +12,6 @@ This documentation is to help new users get onboarded with compute clusters at O
 * [Introduction to OSC Webinar Recording](https://vimeo.com/502772400) and [Powerpoint](https://github.com/umaine-research/OSC_Training/blob/main/images/Intro_OSC_virtual_072021.pdf)
 * [Introduction to OnDemand](https://youtu.be/DfK7CppI-IU)
 * [OSC Login Environment](https://www.osc.edu/supercomputing/login-environment-at-osc)
-* [File System Overview](https://www.osc.edu/supercomputing/storage-environment-at-osc/available-file-systems)
 
 
 **Linux**
@@ -21,6 +20,8 @@ This documentation is to help new users get onboarded with compute clusters at O
 * [Linux Shortcuts](https://www.osc.edu/documentation/tutorials/unix-basics/unix-shortcuts)
 
 **Supercomputing**
+* [File System Overview](https://www.osc.edu/supercomputing/storage-environment-at-osc/available-file-systems)
+* [Job Submission](https://www.osc.edu/supercomputing/batch-processing-at-osc/job-scripts)
 * [Supercomputing FAQs](https://www.osc.edu/resources/getting_started/supercomputing_faq)
 
 
