@@ -26,7 +26,7 @@ Please complete the short quiz covering the introductory materials above.
 
 <br>
 
-Step 3 - Account and Project Access
+Step 3 - Account/Project Access
 ============
 Get an account and request project access by going to https://my.osc.edu/ and click on the blue 'Sign Up' button to create a new account.
 
