@@ -7,9 +7,15 @@ R and RStudio
 ============
 R is a language designed for statistical computing and graphics. The home page for R is at https://www.r-project.org. Currently OSC clusters have multiple versions of R pre-installed.
 
-The current default version of R available on OSC systems:
-* Owens: R/3.5.0; rstudio/1.1.380
-* Pitzer: R/3.5.1-intel18
+**Useful Resources:**
+
+* [Quick-R](https://www.statmethods.net/interface/help.html) by DataCamp is a useful starting place
+
+* [Efficient R Programming](https://csgillespie.github.io/efficientR/) - O'Reilly book online version
+
+<br>
+
+**The current default version of R available on OSC systems:**
 
 | Versions          	| Owens 	| Pitzer 	|
 |-------------------	|:-----:	|:------:	|
@@ -68,8 +74,4 @@ RStudio is an integrated development environment (IDE) for R. It includes a cons
 
 
 
-
-### Useful References
-[Quick-R](https://www.statmethods.net/interface/help.html) by DataCamp is a useful starting place
-[Efficient R Programming](https://csgillespie.github.io/efficientR/) - O'Reilly book online version
 
