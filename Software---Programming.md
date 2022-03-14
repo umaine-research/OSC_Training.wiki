@@ -30,9 +30,41 @@ To view available modules, use: `module avail R` or use `module spider R/version
 
 ## Terminal Access
 
+To load your terminal environment for R, use the following command:
+`module load R/version`
+
+Example: `module load R/3.5.0`
+
+Once your terminal environment is configured, you can start using the software by typing: `R`
+
+>Running R interactively on a login node for extended computations is not recommended and may violate OSC usage policy. Users can either request compute nodes to run R interactively or run R in batch.
+
 ## Interactive R
 
+To run R though an interactive terminal session, request the following resources using the command: 
+
+`sinteractive -A <projectID> -N 1 -n 10 -t 01:00:00`
+
+When the resources are ready, launch the R module:
+`module load R/3.5.0`
+`R`
+
+## Batch Usage
+
+To submit an R job script to the scheduler, create a batch script to request resources as follows:
+
+<img src="R_slurm.png")
+
 ## RStudio Server
+
+RStudio is an integrated development environment (IDE) for R. It includes a console, syntax-highlighting editor that supports direct code execution, as well as tools for plotting, history, debugging and workspace management. To access an RStudio session and request computing resources, use the following steps:
+
+* 1: Log on to https://ondemand.osc.edu. Please see the [OnDemand Guide](https://www.osc.edu/resources/online_portals/ondemand) for instructions on how to use this service.
+
+* 2: Click on the Interactive Apps dropdown menu from the header and select RStudio Server
+* 3: Request resources using the pre-filled options to select cluster, R version, ProjectID, walltime, node type, and cores.
+
+* 3: Click the blue Launch button to start the Rstudio App session
 
 
 
