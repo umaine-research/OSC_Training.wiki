@@ -64,7 +64,7 @@ Get the wget package to retrieve content for software installers
 
 ### a. Create a Conda environment
 
-`conda env create -n name_of_environment`
+`conda create -n name_of_environment`
 
 > OPTIONAL: If you already have a Conda software installer file (.yml), you can create an environment using the specific installer file using the command below: 
 This step will take some time for all the dependency packages to be downloaded and extracted
