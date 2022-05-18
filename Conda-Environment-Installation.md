@@ -5,7 +5,7 @@ To run Miniconda3 on the OSC platform,
 
 _**OR**_
 
-- You can install it on your user account using the step-by-step instructions below.
+- You can install it on your user account natively using the step-by-step instructions (1-6) below.
 <br>
 <br>
 How to natively install Miniconda3 in your OSC user account, and setup a working environment with your pre-installed software:
@@ -74,6 +74,7 @@ This step will take some time for all the dependency packages to be downloaded a
 
 This step will take some time for all the dependency packages to be downloaded and extracted
 
+<br>
 
 ### b. Activate the Conda environment and add additional software/packages
 >NOTE: Environment must be activated before installing additional software 
@@ -85,12 +86,12 @@ _**Optional Package Install:**_
 
 - Shapeit4: `conda install shapeit4` THEN update to latest: `conda update shapeit4`
 
+<br>
 
-### d. Test Conda activation
+### c. Test Conda activation
 `software --help`
 
-
-### e. Deactivate environment
+### d. Deactivate environment
  - To deactivate an active Conda environment, and return to the base environment, or activate a different Conda environmnent, run the following command: <br>
 `conda deactivate`
 <br>
