@@ -8,7 +8,9 @@ _**OR**_
 - You can install it on your user account natively using the step-by-step instructions (1-6) below.
 <br>
 <br>
-How to natively install Miniconda3 in your OSC user account, and setup a working environment with your pre-installed software:
+
+### Native install 
+- Install Miniconda3 in your OSC user account, and setup a working environment with your pre-installed software:
 
 #### 1. Download the Miniconda installer
 `wget https://repo.anaconda.com/miniconda/Miniconda3-py39_4.11.0-Linux-x86_64.sh`
