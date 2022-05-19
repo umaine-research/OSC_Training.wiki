@@ -84,14 +84,23 @@ This step will take some time for all the dependency packages to be downloaded a
 `source activate name_of_environment`
 
 _**Optional Package Install:**_
-- Whatshap Package:`conda install whatshap nomkl`
+- **Whatshap Package:**
+> First enable the “bioconda” and “conda-forge” channels
+> * `conda config --add channels defaults`
+> * `conda config --add channels bioconda`
+> * `conda config --add channels conda-forge`
 
-- Shapeit4: `conda install shapeit4` THEN update to latest: `conda update shapeit4`
+> `conda install whatshap nomkl`
+
+<br>
+
+- **Shapeit4:** 
+> `conda install shapeit4` THEN update to latest: `conda update shapeit4`
 
 <br>
 
 ### c. Test Conda activation
-`software --help`
+`software_name --help`
 
 ### d. Deactivate environment
  - To deactivate an active Conda environment, and return to the base environment, or activate a different Conda environmnent, run the following command: <br>
