@@ -91,7 +91,7 @@ _**Optional Package Install:**_
 > * `conda config --add channels conda-forge`
 
 > `conda install whatshap nomkl`
-
+When prompted to proceed, type 'yes'
 <br>
 
 - **Shapeit4:** 
