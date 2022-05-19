@@ -112,4 +112,4 @@ When prompted to proceed, type 'yes'
 Within your bash file, after your #Sbatch commands, call miniconda3 and your conda environment by including the following commands:
 
 - `module load miniconda3`
-- `module load conda-environment-name`
+- `source activate conda-environment-name`
