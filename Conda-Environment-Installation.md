@@ -81,7 +81,7 @@ This step will take some time for all the dependency packages to be downloaded a
 ### b. Activate the Conda environment and add additional software/packages
 >NOTE: Environment must be activated before installing additional software 
 
-`conda activate name_of_environment`
+`source activate name_of_environment`
 
 _**Optional Package Install:**_
 - Whatshap Package:`conda install whatshap nomkl`
