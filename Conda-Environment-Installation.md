@@ -100,7 +100,7 @@ When prompted to proceed, type 'yes'
 <br>
 
 ### c. Test Conda activation
-`software_name --help`
+`software_name --help` OR List all software installed in active environment: `conda list`
 
 ### d. Deactivate environment
  - To deactivate an active Conda environment, and return to the base environment, or activate a different Conda environmnent, run the following command: <br>
