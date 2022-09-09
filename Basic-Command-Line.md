@@ -22,8 +22,8 @@ Below are some common bash commands to get you started.
     <td>back up one directory</td>
   </tr>
   <tr>
-    <td><code>cdw2</td>
-    <td>back up to the work2 directory</td>
+    <td><code>cd</td>
+    <td>back to your user home directory</td>
   </tr>
   <tr>
     <td><code>mkdir dir1</td>
