@@ -3,7 +3,7 @@
 Account Setup
 ============
 
-If you are interested in obtaining more information about using the services at OSC for your research needs, please contact UMaine’s [ARCSIM](https://umaine.edu/arcsim/) group at  [um.arcsim@maine.edu](mailto:um.arcsim@maine.edu).
+If you are interested in obtaining more information about using the services at OSC for your research needs, please contact UMaine’s [ARCSIM](https://umaine.edu/arcsim/) group at [um.arcsim@maine.edu](mailto:um.arcsim@maine.edu).
 
 **_If you have been contacted by your research advisor, or project coordinator about joining an existing project on OSC, please use the information provided below to get started._**
 
@@ -16,7 +16,7 @@ If you are interested in obtaining more information about using the services at 
 
 4. Once you have done that, go back to the portal and login again to confirm account setup. (It might take 24 hours for our system to accept the new account. If it doesn’t work the first time, don’t panic!)
 
-5. Email Kevin Wentworth at [kevin.wentworth@umaine.edu](mailto:kevin.wentworth@umaine.edu) with your account information and he will attach your account to the project allocation.
+5. Email ARCSIM at [um.arcsim@umaine.edu](mailto:um.arcsim@umaine.edu) with your account information and he will attach your account to the project allocation.
 
 If you need assistance with HPC account setup, storage allocations, or login access please fill out the Advanced Research Computing [services request form](https://umaine.edu/arcsim/arc-services-request/).
 
